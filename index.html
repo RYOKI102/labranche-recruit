@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美容師採用｜株式会社ラ・ブランシェ attrait & aere</title>
+<meta name="description" content="湘南エリア7店舗。練習は休みの日にしない美容室。神奈川県内唯一のアカデミー専用サロンで、1年半でスタイリストデビュー。新卒月給24万円〜。">
+<style>
+  :root{
+    --bg:#fdfcfa;
+    --surface:#ffffff;
+    --surface2:#f6f3ee;
+    --line:#e7e2d9;
+    --line2:#d9d2c6;
+    --text:#2b2825;
+    --text2:#4e4842;
+    --muted:#8d8479;
+    --accent:#b4915c;
+    --accent-soft:#f3ece0;
+    --accent-line:#dcc9a7;
+    --green:#06C755;
+    --todo:#c4553f;
+    --todo-bg:#fbeeea;
+    --shadow:0 1px 2px rgba(43,40,37,.04), 0 8px 24px rgba(43,40,37,.06);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;
+    font-size:16px;line-height:1.9;-webkit-font-smoothing:antialiased;
+    padding-bottom:86px;overflow-x:hidden;
+  }
+  img{max-width:100%;display:block}
+  .wrap{max-width:700px;margin:0 auto;padding:0 22px}
+  section{padding:62px 0}
+  .alt{background:var(--surface2)}
+
+  .mincho{font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,serif}
+
+  .label{display:block;font-size:11px;letter-spacing:.22em;color:var(--accent);
+    font-weight:700;margin-bottom:14px}
+  h2{font-size:26px;line-height:1.55;margin:0 0 12px;letter-spacing:.02em;font-weight:600;
+    font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,serif}
+  h3{font-size:17px;line-height:1.6;margin:34px 0 10px;font-weight:700}
+  p{margin:0 0 17px;color:var(--text2)}
+  .sub{color:var(--muted);font-size:14.5px;margin-bottom:30px}
+  .big{font-size:19px;line-height:1.85;font-weight:600;color:var(--text)}
+
+  /* ---------- HERO ---------- */
+  .hero{position:relative;background:var(--surface)}
+  .hero-img{position:relative;height:44vh;min-height:280px;max-height:420px;overflow:hidden}
+  .hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;
+    transform:scale(1.28);transform-origin:50% 82%}
+  .hero-img:after{content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(253,252,250,.12) 0%,rgba(253,252,250,0) 42%,rgba(253,252,250,.9) 92%,var(--bg) 100%)}
+  .hero-body{position:relative;z-index:2;margin-top:-34px;padding-bottom:48px}
+  .hero .brand{display:flex;align-items:center;flex-wrap:wrap;gap:13px;margin-bottom:22px}
+  .hero .brand .logo{height:36px;width:auto}
+  .hero .brand .tag{font-size:14px;font-weight:700;letter-spacing:.12em;color:#fff;
+    background:var(--accent);border-radius:99px;padding:6px 16px;white-space:nowrap}
+  .hero h1{font-size:33px;line-height:1.52;margin:0 0 18px;letter-spacing:.03em;font-weight:600;
+    font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,serif}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero .who{font-size:14.5px;color:var(--muted);margin:0 0 26px;line-height:1.85}
+  .herostats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);
+    border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+  .herostats div{background:var(--surface);padding:16px 6px;text-align:center}
+  .herostats b{display:block;font-size:25px;color:var(--accent);line-height:1.1;font-weight:700;
+    font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,serif}
+  .herostats b small{font-size:12px;margin-left:1px}
+  .herostats span{display:block;font-size:11px;color:var(--muted);margin-top:7px;letter-spacing:.03em}
+
+  /* ---------- 比較表 ---------- */
+  .cmp{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:6px 0 10px;
+    background:var(--surface);box-shadow:var(--shadow)}
+  .cmp-head{display:grid;grid-template-columns:1fr 1fr}
+  .cmp-head div{padding:13px 12px;font-size:12px;font-weight:700;text-align:center;letter-spacing:.04em}
+  .cmp-head div:first-child{color:var(--muted);background:var(--surface2)}
+  .cmp-head div:last-child{color:#fff;background:var(--accent)}
+  .cmp-row{display:grid;grid-template-columns:1fr 1fr}
+  .cmp-topic{grid-column:1/-1;background:var(--surface2);padding:9px 14px;
+    font-size:11.5px;font-weight:700;color:var(--muted);letter-spacing:.08em;
+    border-top:1px solid var(--line)}
+  .cmp-row > div{padding:15px 13px;font-size:13.5px;line-height:1.7;color:var(--text2)}
+  .cmp-row > div:first-child{border-right:1px solid var(--line)}
+  .cmp-row > div:last-child{background:var(--accent-soft);font-weight:600;color:var(--text)}
+
+  /* ---------- 画像 ---------- */
+  .shot{margin:24px 0;border-radius:14px;overflow:hidden;box-shadow:var(--shadow);
+    background:var(--surface)}
+  .shot img{width:100%;height:240px;object-fit:cover;object-position:50% 56%}
+  .shot figcaption{padding:11px 15px;font-size:12.5px;color:var(--muted)}
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}
+  .duo img{width:100%;height:210px;object-fit:cover;border-radius:12px;box-shadow:var(--shadow)}
+
+  /* ---------- 週スケジュール ---------- */
+  .week{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin:24px 0 12px}
+  .day{border-radius:10px;padding:12px 2px;text-align:center;font-size:11px;line-height:1.5;
+    border:1px solid var(--line);background:var(--surface);color:var(--muted)}
+  .day b{display:block;font-size:12px;margin-bottom:5px;font-weight:700}
+  .day.work{background:var(--surface2);color:var(--text2)}
+  .day.aca{background:var(--accent);border-color:var(--accent);color:#fff}
+  .day.aca b{color:#fff}
+  .day.off{opacity:.5}
+  .legend{display:flex;flex-wrap:wrap;gap:15px;font-size:12px;color:var(--muted)}
+  .legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;
+    vertical-align:-1px}
+
+  /* ---------- カード ---------- */
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:20px 0}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;
+    padding:19px 17px;box-shadow:var(--shadow)}
+  .card b{display:block;font-size:26px;color:var(--accent);line-height:1.15;font-weight:700;
+    font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,serif}
+  .card b small{font-size:14px}
+  .card span{display:block;font-size:12.5px;color:var(--muted);margin-top:7px}
+
+  /* ---------- 求人カード ---------- */
+  .job{background:var(--surface);border:1px solid var(--line);border-radius:13px;
+    padding:15px 17px;margin-bottom:10px;box-shadow:var(--shadow);line-height:1.6}
+  .job .type{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;
+    color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-line);
+    padding:2px 10px;border-radius:99px;margin-bottom:7px}
+  .job h4{margin:0 0 2px;font-size:15.5px;font-weight:700;line-height:1.5}
+  .job .pay{font-size:19px;font-weight:700;color:var(--accent);line-height:1.35;
+    font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,serif}
+  .job .pay small{font-size:12.5px;color:var(--text2);font-weight:500;font-family:inherit}
+  .job p{margin:5px 0 0;font-size:13px;color:var(--muted);line-height:1.65}
+
+  /* ---------- カリキュラム ---------- */
+  .curr{border-left:2px solid var(--accent-line);margin:22px 0 10px;padding-left:20px}
+  .curr .yr{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--accent);
+    margin:22px 0 10px}
+  .curr .yr:first-child{margin-top:0}
+  .cstep{position:relative;padding:10px 0}
+  .cstep:before{content:"";position:absolute;left:-26px;top:19px;width:9px;height:9px;
+    border-radius:50%;background:var(--accent);border:2px solid var(--bg)}
+  .cstep b{display:block;font-size:12px;color:var(--muted);font-weight:700;letter-spacing:.04em}
+  .cstep span{font-size:15px;font-weight:600;color:var(--text)}
+  .cstep.debut span{color:var(--accent);font-size:17px}
+
+  /* ---------- テーブル ---------- */
+  .tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0;
+    border:1px solid var(--line);border-radius:14px;background:var(--surface);
+    box-shadow:var(--shadow)}
+  table{width:100%;border-collapse:collapse;font-size:14.5px}
+  th,td{padding:15px 14px;text-align:left;border-bottom:1px solid var(--line);color:var(--text2)}
+  tr:last-child th,tr:last-child td{border-bottom:none}
+  tbody th{background:var(--surface2);font-size:12.5px;font-weight:700;color:var(--muted);
+    white-space:nowrap;width:34%;vertical-align:top}
+
+  /* ---------- 引用・オーナー ---------- */
+  .quote{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);
+    border-radius:4px 14px 14px 4px;padding:24px 22px;margin:24px 0;font-size:20px;
+    line-height:1.75;font-weight:600;box-shadow:var(--shadow);
+    font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,serif}
+  .quote cite{display:block;font-style:normal;font-size:12px;color:var(--muted);
+    margin-top:14px;font-weight:400;font-family:-apple-system,sans-serif}
+  .ownerimg{width:100%;max-width:300px;border-radius:14px;box-shadow:var(--shadow);
+    aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;margin:0 auto}
+
+  /* ---------- スタッフ ---------- */
+  .voice{background:var(--surface);border:1px solid var(--line);border-radius:14px;
+    overflow:hidden;margin-bottom:14px;box-shadow:var(--shadow)}
+  .voice img{width:100%;height:168px;object-fit:cover;object-position:50% 26%}
+  .voice .body{padding:14px 17px 16px}
+  .voice .who{font-size:15.5px;font-weight:700;margin-bottom:1px;line-height:1.5}
+  .voice .role{font-size:11.5px;color:var(--accent);font-weight:700;letter-spacing:.05em;
+    margin-bottom:8px;line-height:1.5}
+  .voice p{font-size:13px;line-height:1.72;margin:0;color:var(--text2)}
+
+  /* ---------- 店舗 ---------- */
+  .shops{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:20px 0}
+  .shop{border-radius:13px;overflow:hidden;background:var(--surface);border:1px solid var(--line);
+    box-shadow:var(--shadow)}
+  .shop img{width:100%;height:124px;object-fit:cover}
+  .shop .n{display:block;padding:11px 13px 3px;font-size:13px;font-weight:700;line-height:1.45}
+  .shop .a{display:block;padding:0 13px 13px;font-size:11.5px;color:var(--muted);line-height:1.6}
+
+  /* ---------- フロー ---------- */
+  .flow{counter-reset:f}
+  .fstep{display:flex;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+  .fstep:last-child{border-bottom:none}
+  .fstep .n{flex:0 0 32px;height:32px;border-radius:50%;background:var(--accent);
+    color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;
+    justify-content:center;margin-top:3px}
+  .fstep b{display:block;font-size:16px;margin-bottom:5px;font-weight:700}
+  .fstep span{font-size:13.5px;color:var(--muted);line-height:1.8}
+
+  /* ---------- FAQ ---------- */
+  details{border:1px solid var(--line);border-radius:13px;margin-bottom:10px;
+    background:var(--surface);box-shadow:var(--shadow)}
+  summary{padding:17px 19px;cursor:pointer;font-size:15px;font-weight:700;list-style:none;
+    position:relative;padding-right:48px;line-height:1.6}
+  summary::-webkit-details-marker{display:none}
+  summary:after{content:"＋";position:absolute;right:19px;top:17px;color:var(--accent);font-weight:700}
+  details[open] summary:after{content:"−"}
+  details p{margin:0;padding:0 19px 18px;font-size:14px;color:var(--text2);line-height:1.85}
+
+  /* ---------- 学校 ---------- */
+  .schools{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+  .schools span{font-size:12.5px;background:var(--surface);border:1px solid var(--line);
+    border-radius:99px;padding:6px 14px;color:var(--text2)}
+
+  /* ---------- 要確認 ---------- */
+  .todo{color:var(--todo);background:var(--todo-bg);border:1px dashed var(--todo);
+    border-radius:5px;padding:1px 7px;font-size:12px;font-weight:700;white-space:nowrap}
+  .todobox{border:1px dashed var(--todo);background:var(--todo-bg);border-radius:12px;
+    padding:15px 18px;margin:18px 0;font-size:13px;color:var(--todo);line-height:1.8}
+  .todobox b{display:block;margin-bottom:3px}
+
+  /* ---------- CTA ---------- */
+  .sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;
+    background:rgba(253,252,250,.93);backdrop-filter:blur(14px);
+    border-top:1px solid var(--line);padding:11px 20px calc(11px + env(safe-area-inset-bottom))}
+  .sticky a{display:block;max-width:660px;margin:0 auto;background:var(--green);color:#fff;
+    text-decoration:none;font-weight:700;font-size:16.5px;text-align:center;
+    padding:15px;border-radius:12px;box-shadow:0 4px 14px rgba(6,199,85,.28)}
+  .sticky a small{display:block;font-size:11.5px;font-weight:500;opacity:.92;margin-top:2px}
+
+  .final{position:relative;overflow:hidden;padding:0;text-align:center}
+  .final img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+    object-position:50% 38%}
+  .final:after{content:"";position:absolute;inset:0;background:rgba(253,252,250,.82)}
+  .final .inner{position:relative;z-index:2;padding:76px 0}
+  .final h2{margin-bottom:14px}
+
+  footer{padding:34px 0 40px;text-align:center;font-size:12px;color:var(--muted);
+    border-top:1px solid var(--line);line-height:2}
+  footer b{color:var(--text2)}
+
+  @media(min-width:640px){
+    .hero-img{height:72vh}
+    .hero h1{font-size:42px}
+    h2{font-size:31px}
+    .cards{grid-template-columns:repeat(4,1fr)}
+    .shops{grid-template-columns:repeat(3,1fr)}
+    .duo img{height:280px}
+    .voice{display:grid;grid-template-columns:200px 1fr;align-items:stretch}
+    .voice img{height:100%;min-height:195px}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HERO ================= -->
+<div class="hero">
+  <div class="hero-img">
+    <img src="lb-event01.jpg" alt="アカデミーでの講習の様子">
+  </div>
+  <div class="hero-body">
+    <div class="wrap">
+      <div class="brand">
+        <img class="logo" src="lb-logo_black.png" alt="attrait &amp; aere AVEDA">
+        <span class="tag">美容師 採用</span>
+      </div>
+      <h1>練習のために、<br><em>休みを使わない。</em></h1>
+      <p class="who">湘南エリアを中心に7店舗。<br>神奈川県内で唯一、アカデミー専用サロンを持つ美容室グループです。</p>
+      <div class="herostats">
+        <div><b>7<small>店舗</small></b><span>湘南・横浜</span></div>
+        <div><b>24<small>万〜</small></b><span>新卒の月給</span></div>
+        <div><b>1.5<small>年</small></b><span>でデビュー</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= 比較 ================= -->
+<section>
+  <div class="wrap">
+    <span class="label">WHY US</span>
+    <h2>ここが、よくある美容室と<br>違います</h2>
+    <p class="sub">5つだけ比べてみてください。</p>
+
+    <div class="cmp">
+      <div class="cmp-head"><div>よくある美容室</div><div>ラ・ブランシェ</div></div>
+
+      <div class="cmp-row">
+        <div class="cmp-topic">練習の時間</div>
+        <div>休みの日や、営業後に残って練習する</div>
+        <div>出勤日の中に、練習日がある</div>
+      </div>
+      <div class="cmp-row">
+        <div class="cmp-topic">練習する場所</div>
+        <div>閉店後の店内で、場所を空けてから</div>
+        <div>アカデミー専用サロンがある</div>
+      </div>
+      <div class="cmp-row">
+        <div class="cmp-topic">誰が教えるか</div>
+        <div>先輩によって言うことが違う</div>
+        <div>幹部と教育部だけが教える。内容を統一</div>
+      </div>
+      <div class="cmp-row">
+        <div class="cmp-topic">昇給の決まり方</div>
+        <div>店長や上司の評価で決まる</div>
+        <div>資格のポイント制。星の数で決まる</div>
+      </div>
+      <div class="cmp-row">
+        <div class="cmp-topic">デビューまで</div>
+        <div>3〜5年かかることも</div>
+        <div>1年半（地域で最短を目指しています）</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= アカデミー ================= -->
+<section class="alt">
+  <div class="wrap">
+    <span class="label">01 ／ ACADEMY</span>
+    <h2>練習日は「休みの日」では<br>ありません</h2>
+    <p class="sub">神奈川県内で唯一の、アカデミー専用サロンがあります。</p>
+
+    <figure class="shot">
+      <img src="lb-event02.jpg" alt="アカデミー専用サロンでの講習"
+           style="object-position:50% 46%">
+      <figcaption>アカデミー専用サロンでの講習。出勤日の中に組み込まれています。</figcaption>
+    </figure>
+
+    <div class="week">
+      <div class="day work"><b>月</b>出勤</div>
+      <div class="day off"><b>火</b>休み</div>
+      <div class="day work"><b>水</b>出勤</div>
+      <div class="day aca"><b>木</b>練習</div>
+      <div class="day work"><b>金</b>出勤</div>
+      <div class="day work"><b>土</b>出勤</div>
+      <div class="day off"><b>日</b>休み</div>
+    </div>
+    <div class="legend">
+      <span><i style="background:var(--surface2);border:1px solid var(--line)"></i>出勤</span>
+      <span><i style="background:var(--accent)"></i>アカデミー（練習日）</span>
+      <span><i style="background:var(--surface);border:1px solid var(--line)"></i>休み</span>
+    </div>
+    <p style="font-size:12px;color:var(--muted);margin-top:10px">※曜日は店舗・個人によって異なります。</p>
+
+    <p class="big">休みを削って練習する必要がありません。</p>
+    <p>専用のスタジオと動画教材を用意しています。教えるのは幹部です。一人ひとりに合った成長スピードで、サポート体制を整えています。</p>
+
+    <div class="duo">
+      <img src="./academy-1.jpg" alt="練習の様子" style="object-position:50% 34%">
+      <img src="lb-event03.jpg" alt="講習の様子">
+    </div>
+  </div>
+</section>
+
+<!-- ================= カリキュラム ================= -->
+<section>
+  <div class="wrap">
+    <span class="label">02 ／ CURRICULUM</span>
+    <h2>デビューまでの道のりが、<br>決まっています</h2>
+    <p class="sub">何をいつ身につけるかが、月単位で決まっています。</p>
+
+    <div class="curr">
+      <div class="yr">1年目</div>
+      <div class="cstep"><b>4〜6月</b><span>シャンプー・接客</span></div>
+      <div class="cstep"><b>6〜8月</b><span>カラー理論・技術</span></div>
+      <div class="cstep"><b>9〜11月</b><span>ブロー・アイロン</span></div>
+      <div class="cstep"><b>11〜3月</b><span>パーマ理論・技術</span></div>
+
+      <div class="yr">2年目</div>
+      <div class="cstep"><b>4〜10月</b><span>カット基礎 〜 サロンスタイル・モデルカット</span></div>
+      <div class="cstep debut"><b>11月</b><span>スタイリストデビュー</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 募集職種 ================= -->
+<section class="alt">
+  <div class="wrap">
+    <span class="label">03 ／ JOB OPENINGS</span>
+    <h2>募集職種と給与</h2>
+    <p class="sub">金額を先に出します。面接前に知っておいてほしいので。</p>
+
+    <div class="job">
+      <span class="type">正社員（新卒）</span>
+      <h4>アシスタント</h4>
+      <div class="pay">月給 24万円〜</div>
+      <p>教育体制万全。デビューまで安心して成長できます。</p>
+    </div>
+
+    <div class="job">
+      <span class="type">正社員（第二新卒）</span>
+      <h4>アシスタント</h4>
+      <div class="pay">月給 24万円〜</div>
+      <p>新たな環境でアシスタント業務を。スタイリストデビューを目指しましょう。</p>
+    </div>
+
+    <div class="job">
+      <span class="type">正社員（中途）</span>
+      <h4>アシスタント</h4>
+      <div class="pay">月給 24万円〜</div>
+      <p>お客様を笑顔に、美しくする仕事をここでしませんか。</p>
+    </div>
+
+    <div class="job">
+      <span class="type">正社員（中途）</span>
+      <h4>スタイリスト</h4>
+      <div class="pay">月給 24万円〜<small>　＋ 指名売上歩合 ＋ 店販歩合</small></div>
+      <p>スタイリストへの還元体制を徹底しています。経験をぜひ活かしてください。</p>
+    </div>
+
+    <div class="job">
+      <span class="type">パート・アルバイト</span>
+      <h4>アシスタント</h4>
+      <div class="pay">時給 1,112円〜</div>
+      <p>ブランクがあっても大丈夫。あなたのスキルで新たなスタートを。</p>
+    </div>
+
+    <h3>昇給は「星の数」で決まります</h3>
+    <p>資格を取るとポイントが入り、一定数で星のランクが上がります。上司の主観では決まりません。</p>
+    <div class="cards">
+      <div class="card"><b>★</b><span>ブロンズ</span></div>
+      <div class="card"><b>★★</b><span>シルバー</span></div>
+      <div class="card"><b>★★★</b><span>ゴールド</span></div>
+      <div class="card"><b>★★★★</b><span>ブラック</span></div>
+    </div>
+    <p>給与の形も、固定＋歩合／完全歩合／役職手当の中から、<strong>その人が一番高く取れる組み合わせをこちらから提案します。</strong></p>
+  </div>
+</section>
+
+<!-- ================= 働き方 ================= -->
+<section>
+  <div class="wrap">
+    <span class="label">04 ／ WORK STYLE</span>
+    <h2>働き方を、自分で選べます</h2>
+    <p class="sub">プライベートを大事にしたい人も、稼ぎたい人もいます。</p>
+
+    <p>正社員は<strong>週休2日</strong>。それに加えて、パート・アルバイトでの採用も行っています。プライベートの環境にあわせた時間勤務で、シフトを組むことができます。</p>
+    <p>結婚・出産のあとも働き続けているスタッフがいます。</p>
+
+    <div class="duo">
+      <img src="lb-event08.jpg" alt="スタッフのおでかけ">
+      <img src="lb-event10.jpg" alt="サロンワーク">
+    </div>
+  </div>
+</section>
+
+<!-- ================= 教育 ================= -->
+<section class="alt">
+  <div class="wrap">
+    <span class="label">05 ／ EDUCATION</span>
+    <h2>「俺的には」で教える人を、<br>置いていません</h2>
+
+    <p class="big">言うことが人によって違うと、新人が一番迷います。<br>そして、一番辞めたくなります。</p>
+    <p>だから当社では、教える人を<strong>幹部と、各店に1名いる教育部だけ</strong>に限定しています。それ以外のスタイリストは教育に関わりません。教え方は毎月のミーティングで統一しています。</p>
+    <p>スタッフ同士のコミュニケーションも大切にしているので、美容の知識を気軽に聞きやすい環境です。</p>
+
+    <figure class="shot">
+      <img src="lb-event06.jpg" alt="講習の様子">
+      <figcaption>毎月の講習とミーティングで、教える内容をそろえています。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ================= 面接 ================= -->
+<section>
+  <div class="wrap">
+    <span class="label">06 ／ INTERVIEW</span>
+    <h2>面接で聞くのは、<br>ほぼこの一問です</h2>
+
+    <img class="ownerimg" src="./owner.jpg" alt="">
+
+    <div class="quote">
+      あなたは、運がいいですか。<br>悪いですか。
+      <cite>— 代表 高瀬 信幸／面接で必ず聞いている質問</cite>
+    </div>
+
+    <p>技術は、入ってから教えられます。でも、ものの受け取り方は教えられません。</p>
+    <p>どう見ても大変な状況なのに「運がいい」と言える人は、<strong>人に感謝できる人</strong>です。</p>
+    <p>迷ったときは、運がいいと答えた人を採ります。</p>
+  </div>
+</section>
+
+<!-- ================= スタッフの声 ================= -->
+<section class="alt">
+  <div class="wrap">
+    <span class="label">07 ／ VOICE</span>
+    <h2>働いている人の声</h2>
+
+    <div class="voice">
+      <img src="lb-staff1.jpg" alt="稲垣 華">
+      <div class="body">
+        <div class="who">稲垣 華</div>
+        <div class="role">アシスタント／平塚店（正社員）</div>
+        <p>入社した頃は分からないことも多く不安がありましたが、アカデミー体制があり技術を磨ける時間が確保されているので、焦ることなく技術を磨けます。デビューを目指して頑張ってます。</p>
+      </div>
+    </div>
+
+    <div class="voice">
+      <img src="lb-staff3.jpg" alt="比留川 あゆ美">
+      <div class="body">
+        <div class="who">比留川 あゆ美</div>
+        <div class="role">スタイリスト／藤沢店（パート・アルバイト）</div>
+        <p>2児のママで子育て奮闘中の美容師です。ママ目線で作るスタイルで、日々のライフスタイルにあったデザインをお客様に提案します。結婚出産後も安心して働ける環境や待遇があるので有り難いです。</p>
+      </div>
+    </div>
+
+    <div class="voice">
+      <img src="lb-staff4.jpg" alt="SAKU">
+      <div class="body">
+        <div class="who">SAKU</div>
+        <div class="role">店長／大船店（正社員）</div>
+        <p>お客様・スタッフが笑顔で溢れてる明るい店舗ばかりです。経験豊富なスタッフが多く、マンツーマンで丁寧に技術指導するので安心できます。一緒に学び、共に成長しながら良いサロンにしていきましょう。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 店舗 ================= -->
+<section>
+  <div class="wrap">
+    <span class="label">08 ／ SALON</span>
+    <h2>働く場所</h2>
+    <p class="sub">駅ビル・商業施設を中心に、神奈川県内に7店舗。</p>
+
+    <div class="shops">
+      <div class="shop"><img src="lb-shop1.jpg" alt="attrait 藤沢">
+        <span class="n">attrait 藤沢</span><span class="a">藤沢市南藤沢20-21 3F</span></div>
+      <div class="shop"><img src="lb-shop2.jpg" alt="attrait 茅ヶ崎">
+        <span class="n">attrait 茅ヶ崎</span><span class="a">茅ヶ崎市新栄町11-16 旦恵ビル3F</span></div>
+      <div class="shop"><img src="lb-shop3.jpg" alt="attrait 湘南台">
+        <span class="n">attrait 湘南台</span><span class="a">藤沢市湘南台2-4-6 NOWA BUILD 3F</span></div>
+      <div class="shop"><img src="lb-shop5.jpg" alt="attrait 辻堂">
+        <span class="n">attrait 辻堂</span><span class="a">藤沢市南藤沢2-2-14 ステラ湘南2F</span></div>
+      <div class="shop"><img src="lb-shop4.jpg" alt="attrait 平塚">
+        <span class="n">attrait 平塚</span><span class="a">平塚市紅谷町1-1 アルファビル4F</span></div>
+      <div class="shop"><img src="lb-shop6.jpg" alt="aere AVEDA 大船">
+        <span class="n">aere AVEDA 大船</span><span class="a">横浜市栄区笠間2-2-1</span></div>
+      <div class="shop"><img src="lb-shop7.jpg" alt="aere ゆめが丘ソラトス">
+        <span class="n">aere ゆめが丘ソラトス</span><span class="a">横浜市泉区下飯田町字大原1584-2 ゆめが丘ソラトス1F</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 実績 ================= -->
+<section class="alt">
+  <div class="wrap">
+    <span class="label">09 ／ NUMBERS</span>
+    <h2>数字で見るラ・ブランシェ</h2>
+
+    <figure class="shot">
+      <img src="./hero-staff.jpg" alt="スタッフ集合写真">
+      <figcaption>全体研修のあとに。店舗をまたいで集まる機会があります。</figcaption>
+    </figure>
+
+    <div class="cards">
+      <div class="card"><b>7</b><span>店舗数</span></div>
+      <div class="card"><b>70<small>名</small></b><span>スタッフ</span></div>
+      <div class="card"><b>1<small>割</small></b><span>離職率</span></div>
+      <div class="card"><b>0<small>社</small></b><span>人材紹介の利用</span></div>
+    </div>
+    <p>人材紹介会社を一度も使わずに、ここまで増えました。<strong>人づてと、発信だけで採用しています。</strong></p>
+
+    <h3>採用実績（出身校）</h3>
+    <div class="schools">
+      <span>千葉美容専門学校</span><span>パリ総合美容専門学校</span>
+      <span>東洋理容美容専門学校</span><span>日本美容専門学校</span>
+      <span>ユニバーサルビューティカレッジ</span><span>山野美容専門学校</span>
+      <span>仙台ビューティーアート</span><span>新潟理容美容専門学校</span>
+      <span>山形美容専門学校</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 採用フロー ================= -->
+<section>
+  <div class="wrap">
+    <span class="label">10 ／ FLOW</span>
+    <h2>応募から入社まで</h2>
+
+    <div class="flow">
+      <div class="fstep"><div class="n">1</div><div>
+        <b>見学・問い合わせ・エントリー</b>
+        <span>LINE・メール・求人専用フリーダイヤルから。<br>
+        ①店舗見学　②施術体験（新卒の方は無料体験あり）　③新卒・中途・社員・パート<br>
+        このいずれかをお選びください。</span></div></div>
+      <div class="fstep"><div class="n">2</div><div>
+        <b>面談</b>
+        <span>希望の店舗があればお伝えください。日程を調整して、こちらから折り返しご連絡します。</span></div></div>
+      <div class="fstep"><div class="n">3</div><div>
+        <b>合否のご連絡</b>
+        <span>面談後、お電話にてお知らせいたします。</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="alt">
+  <div class="wrap">
+    <span class="label">11 ／ FAQ</span>
+    <h2>気になることは、<br>先に答えます</h2>
+
+    <details open><summary>練習は休みの日にやるんですか？</summary>
+      <p>いいえ。出勤日の中に練習日（アカデミー）があります。休みを削る必要はありません。神奈川県内で唯一、アカデミー専用のサロンを持っています。</p></details>
+
+    <details><summary>デビューまでどれくらいかかりますか？</summary>
+      <p>1年半でスタイリストデビューを目指すカリキュラムです。何をいつ身につけるかが月単位で決まっていて、一人ひとりの成長スピードに合わせてサポートします。</p></details>
+
+    <details><summary>誰が教えてくれるんですか？</summary>
+      <p>幹部と、各店に1名いる教育部のスタッフだけです。人によって言うことが変わらないよう、教える人を限定しています。</p></details>
+
+    <details><summary>昇給はどうやって決まりますか？</summary>
+      <p>資格を取るとポイントが入り、一定数で星のランクが上がる仕組みです。上司の主観では決まりません。</p></details>
+
+    <details><summary>面接では何を聞かれますか？</summary>
+      <p>「あなたは運がいいですか、悪いですか」は必ず聞いています。技術の試験より、ものの受け取り方を見ています。</p></details>
+
+    <details><summary>未経験やブランクがあっても応募できますか？</summary>
+      <p>大丈夫です。パート・アルバイトでの採用も行っていますので、ブランクのある方も無理のない形から始められます。</p></details>
+
+    <details><summary>見学だけでもいいですか？</summary>
+      <p>もちろんです。店舗見学だけ、施術体験だけでも歓迎しています。新卒の方は施術体験を無料で受けていただけます。</p></details>
+
+    <details><summary>結婚・出産のあとも働けますか？</summary>
+      <p>勤務時間をあわせたシフトで働いているスタッフがいます。2児のママとして働いているスタイリストも在籍しています。</p></details>
+  </div>
+</section>
+
+<!-- ================= 会社概要 ================= -->
+<section>
+  <div class="wrap">
+    <span class="label">12 ／ COMPANY</span>
+    <h2>会社概要</h2>
+    <div class="tablewrap">
+      <table>
+        <tbody>
+          <tr><th>社名</th><td>ラ・ブランシェ（labranche）</td></tr>
+          <tr><th>所在地</th><td>〒251-0047<br>神奈川県藤沢市辻堂2-2-14 ステラ湘南2F</td></tr>
+          <tr><th>代表番号</th><td>0466-53-8601</td></tr>
+          <tr><th>代表名</th><td>高瀬 信幸<br>中川 春樹</td></tr>
+          <tr><th>店舗数</th><td>7店舗（attrait／aere）</td></tr>
+          <tr><th>スタッフ数</th><td>70名</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 最後 ================= -->
+<section class="final">
+  <img src="lb-event11.jpg" alt="">
+  <div class="inner">
+    <div class="wrap">
+      <h2>まずは、話を聞くだけでも。</h2>
+      <p class="sub" style="margin-bottom:0">履歴書は不要です。見学だけでも歓迎します。<br>「ちょっと気になる」くらいで大丈夫です。</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="lb-logo_black.png" alt="attrait &amp; aere"
+         style="height:26px;width:auto;margin:0 auto 18px;opacity:.75"><br>
+    <b>株式会社ラ・ブランシェ</b><br>
+    神奈川県藤沢市辻堂2-2-14 ステラ湘南2F<br>
+    TEL 0466-53-8601
+  </div>
+</footer>
+
+<!-- ================= 固定CTA ================= -->
+<div class="sticky">
+  <a href="#" id="applyBtn">LINEで応募・質問する
+    <small>24時間受付／履歴書は不要です</small></a>
+</div>
+
+</body>
+</html>
